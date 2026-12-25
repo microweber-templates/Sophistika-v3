@@ -266,3 +266,53 @@ body.Sophistika {
     .Sophistika #copyright,
     .Sophistika #powered { text-align: center; flex-basis: auto; }
 }
+
+/* ===== Authored demo content (editorial boutique) — soph-* ===== */
+.Sophistika .soph-intro{text-align:center;max-width:720px;margin:10px auto 50px;padding:0 20px}
+.Sophistika .soph-eyebrow{display:inline-block;font-size:12px;letter-spacing:.22em;text-transform:uppercase;color:#9a8a6a;margin-bottom:18px}
+.Sophistika .soph-intro h2{font-size:34px;font-weight:300;color:#1c1c21;line-height:1.3;margin:0 0 16px}
+.Sophistika .soph-intro p{font-size:16.5px;line-height:1.8;color:#6a6a70;margin:0}
+
+/* lookbook */
+.Sophistika .soph-lookbook{display:grid;grid-template-columns:2fr 1fr;grid-template-rows:1fr 1fr;gap:16px;margin-bottom:64px;min-height:560px}
+.Sophistika .soph-look{position:relative;margin:0;background-size:cover;background-position:center;overflow:hidden;min-height:270px}
+.Sophistika .soph-look-tall{grid-row:1 / span 2}
+.Sophistika .soph-look:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,0) 40%,rgba(0,0,0,.6))}
+.Sophistika .soph-look figcaption{position:absolute;left:0;bottom:0;z-index:1;padding:26px 28px;color:#fff}
+.Sophistika .soph-look figcaption span{display:block;font-size:12px;letter-spacing:.18em;text-transform:uppercase;color:rgba(255,255,255,.75);margin-bottom:6px}
+.Sophistika .soph-look figcaption strong{font-size:21px;font-weight:400}
+
+/* section titles already exist via .section-title; add fallback */
+.Sophistika .soph-section{margin:48px 0}
+.Sophistika .soph-section-title{text-align:center;font-weight:300;color:#1c1c21;margin:0 0 36px;font-size:30px}
+.Sophistika .soph-section-title small{display:block;font-size:12px;letter-spacing:.2em;text-transform:uppercase;color:#9a8a6a;margin-bottom:8px;font-weight:600}
+
+/* products */
+.Sophistika .soph-prod-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:28px}
+.Sophistika .soph-prod{text-align:center}
+.Sophistika .soph-prod-img{height:380px;background-size:cover;background-position:center;margin-bottom:18px}
+.Sophistika .soph-prod h3{font-size:18px;font-weight:400;color:#1c1c21;margin:0 0 4px}
+.Sophistika .soph-prod-cat{display:block;font-size:12px;letter-spacing:.1em;text-transform:uppercase;color:#9a8a6a;margin-bottom:8px}
+.Sophistika .soph-prod-price{font-size:17px;color:#1c1c21;font-weight:600}
+
+/* news */
+.Sophistika .soph-news-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:28px}
+.Sophistika .soph-news{background:#fff}
+.Sophistika .soph-news-img{height:230px;background-size:cover;background-position:center}
+.Sophistika .soph-news-body{padding:22px 4px 0}
+.Sophistika .soph-news-date{display:block;font-size:11.5px;letter-spacing:.1em;text-transform:uppercase;color:#9a8a6a;margin-bottom:10px}
+.Sophistika .soph-news-body h3{font-size:19px;font-weight:400;color:#1c1c21;margin:0 0 10px;line-height:1.35}
+.Sophistika .soph-news-body p{font-size:14.5px;line-height:1.65;color:#6a6a70;margin:0}
+
+/* clients */
+.Sophistika .soph-client-row{display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:48px}
+.Sophistika .soph-client-row span{font-size:22px;letter-spacing:.14em;color:#b7b2a8;font-weight:600;font-family:'Playfair Display',Georgia,serif}
+
+@media(max-width:860px){
+  .Sophistika .soph-lookbook{grid-template-columns:1fr;grid-template-rows:none;min-height:0}
+  .Sophistika .soph-look-tall{grid-row:auto}
+  .Sophistika .soph-prod-grid,.Sophistika .soph-news-grid{grid-template-columns:1fr}
+  .Sophistika .soph-intro h2{font-size:26px}
+  .Sophistika .soph-client-row{gap:24px}
+  .Sophistika .soph-client-row span{font-size:17px}
+}

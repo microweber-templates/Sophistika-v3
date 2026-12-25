@@ -23,7 +23,7 @@ description: Home
     <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Lato:wght@300;400;700&family=Roboto+Slab:wght@300;400&family=Open+Sans:ital,wght@0,300;0,400;1,300&display=swap">
     <link rel="stylesheet" href="{{ template_asset('design-styles/design-vars.css') }}" id="mw-sophistika-design-vars" media="all">
     <link rel="stylesheet" href="{{ asset('packages/microweber-css-framework-bootstrap/css/mw-framework.css') }}" type="text/css">
-    <link rel="stylesheet" href="{{ template_asset('css/sophistika.css') }}">
+    <link rel="stylesheet" href="{{ template_asset('css/sophistika.css') }}?v=2">
 </head>
 <body class="Sophistika">
 <div id="main-container">
