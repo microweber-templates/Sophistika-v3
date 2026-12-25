@@ -1,0 +1,41 @@
+/* =============================================================================
+   Sophistika template — design tokens (design-vars layer).
+   Mirrors the Big/Base/Events design-styles/design-vars.css pattern: ONLY :root
+   custom properties, no rules. Captures Sophistika's monochrome identity — a
+   near-black ink primary (#1c1c21), the dark hero/nav, a light footer, and the
+   Lato webfont (the legacy template's primary face).
+
+   Linked from this template's blades AFTER Base's default design-vars.css (so
+   Sophistika's identity wins) and BEFORE the saved colour scheme + live_edit.css
+   (so user / Live-Edit edits still override). Self-contained via template_asset().
+   ============================================================================= */
+:root {
+    --mw-font-family-sans-serif: 'Lato', sans-serif;
+
+    --mw-primary-color: #1c1c21;
+    --mw-link-color: #2a608b;
+
+    --mw-header-background-color: #1c1c21;
+    --mw-header-link-color: #ffffff;
+    --mw-header-link-hover-color: #cfcfd6;
+
+    --mw-footer-background-color: #ffffff;
+    --mw-footer-primary-color: #adadad;
+    --mw-footer-link-color: #adadad;
+    --mw-footer-button-background-color: #1c1c21;
+    --mw-footer-button-background-hover-color: #7f7f94;
+
+    --mw-btn-padding-block: 14px;
+    --mw-btn-padding-inline: 30px;
+    --mw-btn-background-color: #1c1c21;
+    --mw-btn-background-hover-color: #7f7f94;
+    --mw-btn-border-color: #1c1c21;
+
+    --mw-btn-secondary-background-color: #262626;
+    --mw-btn-secondary-background-hover-color: #41414e;
+    --mw-btn-secondary-border-color: #262626;
+
+    --mw-btn-outline-background-hover-color: #1c1c21;
+    --mw-btn-outline-text-color: #1c1c21;
+    --mw-btn-outline-border-color: #1c1c21;
+}

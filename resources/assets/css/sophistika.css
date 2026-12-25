@@ -1,0 +1,268 @@
+/* =============================================================================
+   Sophistika — ported identity styles (standalone Base child).
+   Faithful port of the legacy Sophistika (liteness) template's OWN design rules:
+   full-bleed dark hero with the SOPHISTIKA wordmark, a translucent sticky nav
+   bar, centred uppercase section titles, the thin 65px accent rule (.hr1),
+   feather-weight (100) headings in Lato, and a light monochrome body.
+
+   The legacy framework CSS (Bootstrap 3 + its icon fonts + colour-scheme
+   switcher) is intentionally NOT dumped here — it collides with Base's
+   Bootstrap 5. Only the template's identity rules are kept and the layout is
+   made self-contained (own .container / flex footer) so it holds up whether or
+   not Base's global framework CSS is present. Colours/fonts live in
+   design-styles/design-vars.css.
+   ============================================================================= */
+
+/* ---- Base typography / identity ------------------------------------------ */
+body.Sophistika {
+    margin: 0;
+    color: #555566;
+    font-family: var(--mw-font-family-sans-serif, 'Lato', sans-serif);
+    background: #ffffff;
+    background-size: cover;
+    background-attachment: fixed;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+.Sophistika *,
+.Sophistika *::before,
+.Sophistika *::after { box-sizing: border-box; }
+
+.Sophistika a { color: inherit; text-decoration: none; }
+.Sophistika img { max-width: 100%; height: auto; border: 0; }
+
+.Sophistika h1, .Sophistika h2, .Sophistika h3,
+.Sophistika h4, .Sophistika h5, .Sophistika h6 {
+    font-family: var(--mw-font-family-sans-serif, 'Lato', sans-serif);
+    font-weight: 100;
+}
+
+.Sophistika p { font-size: 16px; line-height: 24px; }
+
+.Sophistika .container {
+    max-width: 970px;
+    width: 95%;
+    margin: 0 auto;
+    padding: 0;
+    position: relative;
+}
+
+/* thin centred accent rule */
+.Sophistika .hr1 {
+    border: 0;
+    height: 3px;
+    width: 65px;
+    margin: 40px auto;
+    background-color: var(--mw-primary-color, #1c1c21);
+    opacity: 1;
+}
+
+/* ---- Hero header --------------------------------------------------------- */
+.Sophistika #header {
+    position: relative;
+    height: 70vh;
+    min-height: 420px;
+    margin-bottom: 50px;
+    background: var(--mw-header-background-color, #1c1c21) url('../img/header_1.jpg') no-repeat center top;
+    background-size: cover;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.Sophistika #header-overlay {
+    position: absolute;
+    inset: 0;
+    background-color: rgba(0, 0, 0, 0.4);
+    z-index: 0;
+}
+
+.Sophistika #header > .container { position: relative; z-index: 1; text-align: center; }
+
+.Sophistika #logo {
+    font-size: 40px;
+    font-weight: 100;
+    display: inline-block;
+    max-width: 100%;
+    padding-top: 10px;
+    margin: 0;
+    text-align: center;
+}
+.Sophistika #logo a { text-decoration: none; outline: none; color: #ffffff; }
+.Sophistika #logo span { display: block; letter-spacing: 2px; text-transform: uppercase; }
+.Sophistika #logo small {
+    font-size: 40%;
+    display: block;
+    font-weight: 100;
+    padding-top: 5px;
+    letter-spacing: 1px;
+}
+
+.Sophistika #go-to-content-anchor {
+    position: absolute;
+    display: block;
+    left: 50%;
+    bottom: 96px;
+    width: 45px;
+    height: 45px;
+    margin-left: -22px;
+    padding: 5px;
+    text-align: center;
+    border-radius: 66px;
+    border: 2px solid #fff;
+    font-size: 28px;
+    line-height: 32px;
+    color: #ffffff;
+    z-index: 1;
+}
+.Sophistika #go-to-content-anchor:hover { background-color: rgba(255, 255, 255, 0.12); }
+
+/* translucent sticky nav bar pinned to the bottom of the hero */
+.Sophistika #main-menu {
+    position: absolute;
+    left: 0;
+    bottom: 0;
+    width: 100%;
+    min-height: 66px;
+    z-index: 1;
+    background: rgba(0, 0, 0, 0.5);
+    display: flex;
+    align-items: center;
+}
+.Sophistika #main-menu .container {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 16px;
+    min-height: 66px;
+    width: 95%;
+}
+
+/* generic, skin-agnostic styling for whatever the menu module emits */
+.Sophistika #main-menu nav,
+.Sophistika #main-menu ul {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 2px 8px;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+.Sophistika #main-menu a {
+    color: #ffffff;
+    text-transform: uppercase;
+    font-size: 14px;
+    letter-spacing: 0.5px;
+    padding: 10px 14px;
+    display: inline-block;
+}
+.Sophistika #main-menu a:hover,
+.Sophistika #main-menu a.active { color: #ffffff; opacity: 0.75; }
+
+.Sophistika .header-cart { text-align: right; }
+.Sophistika .header-cart * { vertical-align: middle; color: #ffffff; }
+
+/* ---- Content sections ---------------------------------------------------- */
+.Sophistika .section-title {
+    text-transform: uppercase;
+    padding-bottom: 30px;
+    text-align: center;
+}
+.Sophistika .section-title small {
+    display: block;
+    padding-bottom: 6px;
+    font-size: 40%;
+    font-weight: 100;
+    color: inherit;
+}
+
+.Sophistika .box-container { position: relative; }
+.Sophistika .box-container::after { content: ""; display: block; clear: both; }
+
+.Sophistika .latest-items { text-align: center; margin: 30px 0; }
+.Sophistika .latest-items > .section-title { margin-top: 0; }
+.Sophistika .latest-items .description { text-align: justify; }
+
+.Sophistika .content-gallery-slider {
+    margin-bottom: 50px;
+    position: relative;
+}
+.Sophistika .content-gallery-slider img { width: 100%; }
+
+.Sophistika .clients-strip img { margin: 0 auto; }
+
+/* product price chip on the store strip (legacy hover reveal) */
+.Sophistika .product-price-holder {
+    padding: 12px;
+    margin: auto;
+    background: #000;
+    color: #fff;
+    font-size: 12px;
+    box-shadow: 0 4px 4px -3px #000;
+}
+.Sophistika .product-price-holder .price { font-size: 20px; }
+
+/* ---- Buttons (monochrome identity) -------------------------------------- */
+.Sophistika .btn,
+.Sophistika .btn-default,
+.Sophistika .btn-action {
+    border-radius: 0;
+    text-transform: uppercase;
+    border-color: transparent;
+}
+.Sophistika .btn-default,
+.Sophistika .btn-action {
+    background-color: var(--mw-btn-background-color, #1c1c21);
+    color: #ffffff;
+}
+.Sophistika .btn-default:hover,
+.Sophistika .btn-default:focus,
+.Sophistika .btn-action:hover,
+.Sophistika .btn-action:focus {
+    background-color: var(--mw-btn-background-hover-color, #7f7f94);
+    color: #ffffff;
+}
+
+/* ---- Footer -------------------------------------------------------------- */
+.Sophistika #footer {
+    margin-top: 50px;
+    background: var(--mw-footer-background-color, #ffffff);
+    color: #adadad;
+    font-size: 12px;
+}
+.Sophistika #footer .footer-row {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    border-top: 1px solid rgba(194, 194, 194, 0.38);
+    padding: 20px 0;
+}
+.Sophistika #footer p { font-size: 12px; margin: 0; }
+.Sophistika #copyright { flex: 1 1 200px; }
+.Sophistika #footer-menu { flex: 1 1 auto; text-align: center; }
+.Sophistika #footer-menu ul {
+    list-style: none;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 4px 14px;
+    justify-content: center;
+    margin: 0;
+    padding: 0;
+}
+.Sophistika #powered { flex: 1 1 200px; text-align: right; font-size: 11px; }
+.Sophistika #powered a { color: #adadad; }
+
+/* ---- Responsive ---------------------------------------------------------- */
+@media (max-width: 768px) {
+    .Sophistika #header { height: auto; min-height: 360px; padding: 60px 0 86px; }
+    .Sophistika #logo { font-size: 32px; }
+    .Sophistika #main-menu .container { flex-direction: column; gap: 6px; padding: 10px 0; }
+    .Sophistika #footer .footer-row { flex-direction: column; text-align: center; }
+    .Sophistika #copyright,
+    .Sophistika #powered { text-align: center; flex-basis: auto; }
+}

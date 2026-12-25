@@ -1,0 +1,24 @@
+{
+    "name": "microweber-templates/sophistika",
+    "description": "Sophistika — a standalone child of the Base template.",
+    "type": "microweber-template",
+    "authors": [
+        {
+            "name": "Microweber Team",
+            "email": "info@microweber.com"
+        }
+    ],
+    "keywords": [
+        "website",
+        "cms",
+        "template",
+        "sophistika",
+        "child",
+        "base"
+    ],
+    "extra": {
+        "preview_url": "https://sophistika.sites.microweber.page/",
+        "target-dir": "Sophistika"
+    },
+    "license": "MIT"
+}
